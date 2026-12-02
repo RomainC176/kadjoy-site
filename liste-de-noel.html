@@ -120,6 +120,13 @@ section{padding:68px 0}
 .getit .store i{font-size:21px}.getit .store small{font-size:10px}.getit .store b{font-size:15.5px}
 .webline{margin:12px 0 0;font-size:16.5px;color:var(--ink2)}
 .webline a{color:var(--accent-ink);font-weight:700;text-underline-offset:3px}
+/* variante « bientôt » (02/12) : pas de badge des stores, un e-mail pour être prévenu */
+.apps.two{grid-template-columns:repeat(2,1fr);max-width:860px;margin-left:auto;margin-right:auto}
+.app .tag{align-self:flex-start;font:700 12.5px/1 var(--sys);letter-spacing:.04em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent-soft);border-radius:999px;padding:6px 10px;margin-bottom:12px}
+.notify{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.notify input{flex:1 1 180px;min-width:0;min-height:44px;border:1.5px solid var(--line);border-radius:999px;padding:0 16px;font:16px var(--sys);background:#fff;color:var(--ink)}
+.notify+small{display:block;margin-top:10px;font:13.5px/1.4 var(--sys);color:var(--ink2)}
+.app>.btn{margin-top:auto}
 /* gratuit */
 .money{background:var(--card);border:1.5px solid var(--line);border-radius:32px;padding:44px;display:grid;grid-template-columns:1.1fr 1fr;gap:44px;box-shadow:0 8px 26px rgba(90,60,30,.06)}
 .money p{color:var(--ink2);margin:0 0 12px}
@@ -169,7 +176,7 @@ footer .col a{display:block;text-decoration:none;margin:5px 0}
  .duo .ph.f,.duo .ph.b{position:static;transform:none;width:270px}.duo .ph.b{display:none}
  .cta .btn{flex:1 1 100%}
  section{padding:42px 0}
- .steps,.views,.views.two,.apps{grid-template-columns:1fr}
+ .steps,.views,.views.two,.apps,.apps.two{grid-template-columns:1fr}
  .proof,.proof.rev{flex-direction:column;gap:26px;padding:26px 0;align-items:stretch}
  .proof:first-child{padding-top:0}.proof:last-child{padding-bottom:0}
  .proof .v{width:auto}
