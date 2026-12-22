@@ -59,6 +59,10 @@ section{padding:68px 0}
 .hero{display:flex;align-items:center;gap:40px;padding:26px 0 68px}
 .hero .t{flex:1;min-width:0}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
+.slogan{color:var(--ink)}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.slogan{background:linear-gradient(90deg,#F25C54,#3A86FF);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}}
+.slogan-spark{display:inline-block;width:1.1em;height:1.1em;vertical-align:-.12em;margin-left:.12em}
+.subh{font-family:var(--title);font-weight:600;font-size:26px;line-height:1.25;color:var(--ink);margin:0 0 14px}
 .reass{margin:18px 0 0;color:var(--ink2);font-size:16px;font-weight:600}
 .reass span{margin-right:18px;white-space:nowrap;display:inline-block}
 .reass span:before{content:"✓ ";color:var(--noel-ink)}
@@ -185,6 +189,7 @@ footer .col a{display:block;text-decoration:none;margin:5px 0}
  .burger{display:block}
  h1{font-size:38px}h2{font-size:29px}
  .lead{font-size:19px}
+ .subh{font-size:21px}
  .hero{flex-direction:column;gap:30px;padding:10px 0 42px;align-items:stretch}
  .duo{width:100%;height:auto;display:flex;justify-content:center}
  .duo .ph.f,.duo .ph.b{position:static;transform:none;width:270px}.duo .ph.b{display:none}
